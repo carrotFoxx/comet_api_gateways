@@ -1,3 +1,1 @@
-gw.80-249-188-96.sslip.io
-relay.194-87-197-54.sslip.io
-93-100-249-254.sslip.io
+cometvpn-list:1:iY6j5lLuReAwHpj1JHg-2xnXRsULDxNRmetsvwoPLYekS6_gHqoMAj_gbWrSaw10MGO9HHUAU5j6qy5taw0Mq6VglZlqAO-9ro5fw-iFKsJo2ksT37wID874A2dKBj1tBSZGx45AHbhDk7M
